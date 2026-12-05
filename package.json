@@ -1,0 +1,47 @@
+{
+  "name": "engineering-skills",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.4",
+  "scripts": {
+    "catalog": "bun scripts/generate-catalog.mjs",
+    "graph": "bun skills/engineering-orchestrator/scripts/repository-graph.mjs",
+    "commitlint": "bun --bun node_modules/@commitlint/cli/cli.js",
+    "install:skills": "bun run catalog && bun scripts/install-global.mjs",
+    "dev": "bun run catalog && vite",
+    "check": "tsc --noEmit",
+    "build": "bun run catalog && vite build && bun run check",
+    "build:pages": "bun run catalog && vite build --mode pages && bun run check && bun scripts/static-routes.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "1.5.1",
+    "@tanstack/react-query": "5.108.5",
+    "@tanstack/react-router": "1.170.46",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "cn": "^0.5.2",
+    "lucide-react": "1.88.0",
+    "radix-ui": "^1.8.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.3",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@tanstack/router-plugin": "1.170.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "shadcn": "4.24.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}
