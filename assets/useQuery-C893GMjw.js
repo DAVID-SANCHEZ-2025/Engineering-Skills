@@ -1,0 +1,1 @@
+import{f as e,u as t}from"./select-DDpkWk3p.js";function n(n,r){return t(n,e,r)}export{n as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./details-01TmSeXh.js";var t=e;export{t as component};
