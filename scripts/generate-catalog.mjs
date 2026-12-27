@@ -23,7 +23,11 @@ async function examplesFromManual(filename) {
 
 const skillExamples = await examplesFromManual("skills.md");
 const workflowExamples = [...await examplesFromManual("flujos-de-trabajo.md")].map(([title, prompt]) => ({ title, prompt }));
-if (workflowExamples.length !== 2) throw new Error("El manual debe incluir los ejemplos de proyecto nuevo y existente.");
+if (!["Proyecto desde cero", "Proyecto existente", "Crear una tarea"].every(
+  (title) => workflowExamples.some((example) => example.title === title)
+) || !workflowExamples.some(({ prompt }) => prompt.includes("[Describe la tarea]"))) {
+  throw new Error("Revisa los ejemplos de proyecto nuevo, proyecto existente y la plantilla de tarea.");
+}
 
 async function collectSkillFiles(directory, prefix = "") {
   const result = [];
@@ -53,6 +57,14 @@ const skills = await Promise.all(catalog.map(async (item) => {
   const entries = await collectSkillFiles(join(source, item.id));
   entries.sort(([a], [b]) => a === "SKILL.md" ? 1 : b === "SKILL.md" ? -1 : a.localeCompare(b, "en"));
   const files = Object.fromEntries(entries);
+  if (item.id === "github-workflow") {
+    for (const template of ["development.md", "staging.md", "production.md"]) {
+      const source = await readFile(join(root, ".github", "PULL_REQUEST_TEMPLATE", template), "utf8");
+      if (files["references/" + template] !== source.replaceAll("\r\n", "\n")) {
+        throw new Error("La plantilla de github-workflow difiere de la del repositorio: " + template);
+      }
+    }
+  }
   const header = /^---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: ([^\n]+)\n---\n/.exec(files["SKILL.md"] ?? "");
   if (!header || header[1] !== item.id || item.id.length > 64 || header[2].length > 1024) {
     throw new Error("Invalid SKILL.md metadata for " + item.id);

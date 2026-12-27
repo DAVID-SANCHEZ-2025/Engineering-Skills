@@ -6,7 +6,7 @@
   "packageManager": "bun@1.4.4",
   "scripts": {
     "catalog": "bun scripts/generate-catalog.mjs",
-    "graph": "bun skills/engineering-orchestrator/scripts/repository-graph.mjs",
+    "graph": "bun skills/project-context/scripts/repository-graph.mjs",
     "commitlint": "bun --bun node_modules/@commitlint/cli/cli.js",
     "install:skills": "bun run catalog && bun scripts/install-global.mjs",
     "dev": "bun run catalog && vite",

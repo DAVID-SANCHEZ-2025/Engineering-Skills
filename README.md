@@ -1,6 +1,16 @@
 # Engineering Skills
 
-Catálogo en español de diez skills de ingeniería para Codex y Claude Code. Cada skill incluye su manifiesto `SKILL.md` y las referencias que necesita.
+Catálogo en español de treinta y dos skills de ingeniería para Codex y Claude Code. Cada skill incluye su manifiesto `SKILL.md` y las referencias que necesita.
+
+## Flujo recomendado
+
+Instala el paquete completo para que `engineering-orchestrator` coordine las especialidades. Para una base nueva selecciona `project-initialization`. En proyectos existentes `project-context` actualiza el grafo.
+
+1. `task-planning` guarda un plan Markdown por tarea.
+2. `task-development` confirma el plan, crea la rama desde `dev` y repite los ajustes solicitados.
+3. `task-delivery` formatea, revisa y prepara commits y PR hacia `dev`.
+
+Estas tres etapas sustituyen a `task-delivery-workflow`. El instalador conserva las carpetas anteriores. Si ya tenías esa guía, retírala de las skills activas al actualizar. Consulta [ejemplos y especialidades](docs/skills.md).
 
 ## Desarrollo local
 
@@ -13,7 +23,9 @@ bun run dev
 
 Abre la dirección que muestra Vite. Usa `bun run build` para validar TypeScript y generar el sitio en `dist/`. En un servidor estático de propósito general, configura el respaldo a `index.html` para las rutas de la aplicación.
 
-Para GitHub Pages, usa `bun run build:pages` y publica el contenido de `dist/`. La compilación usa la ruta base `/Engineering-Skills/` y genera un `index.html` para cada ruta pública, además del respaldo `404.html`.
+Para comprobar la compilación local, ejecuta `bun run build` y luego `bun run preview`. Abre la URL que muestra Vite.
+
+Para GitHub Pages, usa `bun run build:pages` y publica el contenido de `dist-pages/`. La compilación usa la ruta base `/Engineering-Skills/` y genera un `index.html` para cada ruta pública, además del respaldo `404.html`.
 
 ## Catálogo web e instalación
 
@@ -30,13 +42,13 @@ bun run install:skills codex frontend-engineering
 El instalador escribe en el perfil del agente y actualiza los archivos de las skills seleccionadas. Desde el sitio web, la guía ofrece el comando para instalar todas y cada ficha ofrece su comando individual y el contenido de `SKILL.md` y sus referencias.
 
 Consulta el [manual y ejemplos](docs/README.md) para decidir qué skill usar.
-El apartado **Referencias** del sitio reúne once guías externas y enlaza la fuente oficial de cada una.
+El apartado **Referencias** del sitio reúne guías y documentos externos y enlaza la fuente oficial de cada una.
 
 Para contribuir, consulta las [convenciones de commits y comprobaciones de PR](docs/entrega.md). El [mapa del repositorio](docs/mapa-del-repositorio.md) explica cómo generar y consultar el grafo local.
 
 ## Estructura
 
-- `skills/` contiene las diez skills y sus archivos de distribución.
+- `skills/` contiene las treinta y dos skills y sus archivos de distribución.
 - `src/features/catalog/` contiene los componentes, esquemas, consultas y favoritos del catálogo.
 - `src/routes/` define las rutas por archivo. `src/features/tanstack-router/` contiene la configuración del router y sus componentes compartidos.
 - `src/components/ui/` contiene los componentes compartidos de shadcn/ui.
