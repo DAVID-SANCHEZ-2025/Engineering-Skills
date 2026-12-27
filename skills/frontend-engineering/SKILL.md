@@ -5,7 +5,9 @@ description: Implementa y revisa flujos React con TanStack, Zustand, Zod, formul
 
 # Frontend
 
-Lee [arquitectura de frontend administrativo](references/admin.md) para ubicar archivos y respetar las convenciones existentes. Sigue un flujo real desde la ruta hasta el cliente HTTP antes de agregar una capa.
+Aplica frontend-architecture si está disponible. Conserva las convenciones locales y agrupa componentes, servicios y consultas por dominio. Sigue un flujo real desde la ruta hasta el cliente HTTP antes de agregar una capa.
+
+Según las bibliotecas instaladas y el cambio, consulta tanstack-router para navegación, tanstack-query para caché, tanstack-table para tablas, zustand para estado cliente, axios para transporte, react-hook-form para formularios, zod para contratos y tailwind-css para estilos. Carga solo las guías pertinentes disponibles.
 
 Para diseño visual, maquetación responsive o revisión de usabilidad, aplica ui-ux-design cuando esté disponible.
 

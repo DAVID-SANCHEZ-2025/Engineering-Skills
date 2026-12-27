@@ -6,6 +6,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig(({ mode }) => ({
   base: mode === "pages" ? "/Engineering-Skills/" : "/",
+  build: { outDir: mode === "pages" ? "dist-pages" : "dist" },
   plugins: [tailwind(), tanstackRouter({ target: "react", autoCodeSplitting: true }), react()],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
 }));

@@ -1,7 +1,7 @@
 import { copyFile, mkdir } from "node:fs/promises";
 import { catalog } from "./catalog.mjs";
 
-const output = new URL("../dist/", import.meta.url);
+const output = new URL("../dist-pages/", import.meta.url);
 const index = new URL("index.html", output);
 const paths = ["guia", "referencias", ...catalog.map(({ id }) => `skills/${encodeURIComponent(id)}`)];
 

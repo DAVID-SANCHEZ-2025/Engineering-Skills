@@ -7,6 +7,8 @@ description: Diseña, maqueta y revisa interfaces web modernas, limpias, respons
 
 Aplica esta guía para crear una pantalla, rediseñar un flujo, preparar un wireframe o mejorar la jerarquía, usabilidad o diseño responsive. Si la tarea también modifica rutas, estado o datos de una app React, aplica frontend-engineering cuando esté disponible.
 
+Para implementar estilos en proyectos con Tailwind, consulta tailwind-css si está disponible y conserva los tokens del tema existente.
+
 1. Identifica quién usa la pantalla, qué necesita resolver y cuál es la acción principal. Inspecciona el sistema de diseño y una pantalla comparable. Para una pantalla nueva o un rediseño importante, define primero el orden del contenido y qué cambia entre una vista estrecha y una amplia. Si se pide un wireframe, entrega la estructura y las interacciones al nivel de detalle necesario para revisarlo.
 2. Define la jerarquía con tipografía, espacio, alineación y contraste. Usa los tokens y componentes del proyecto. Para un producto nuevo, asigna funciones claras a los colores y tamaños de texto antes de crear variantes. Usa etiquetas orientadas a la tarea y elimina texto decorativo y acciones duplicadas.
 3. Construye con CSS flexible. Deja que el contenido determine los puntos de quiebre y conserva la relación entre información y acciones cuando cambia el ancho. Usa Grid o Flexbox y los estilos existentes. Con Tailwind y shadcn, adapta los componentes a los tokens, las variantes y la semántica del proyecto.

@@ -7,7 +7,7 @@ export function ReferencesPage() {
       <header className="space-y-3">
         <h1 id="references-heading" className="text-4xl font-bold tracking-tight">Referencias</h1>
         <p className="max-w-3xl text-muted-foreground">
-          Guías mantenidas por los equipos de cada herramienta. Abre la fuente para consultar su alcance e instalación.
+          Consulta la documentación, los estándares y las guías de agentes que complementan las skills del catálogo.
         </p>
       </header>
       <ul className="grid gap-4 md:grid-cols-2">

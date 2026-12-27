@@ -4,7 +4,7 @@ Instala las skills para tu agente y abre el repositorio donde vas a trabajar. Pa
 
 | Qué necesitas | Dónde empezar |
 | --- | --- |
-| Elegir, invocar o combinar skills | [Las diez skills con ejemplos](skills.md) |
+| Elegir, invocar o combinar skills | [Las treinta y tres skills con ejemplos](skills.md) |
 | Preparar un proyecto nuevo, planificar un cambio existente o avanzar de un plan al merge | [Planificación y entrega de proyectos](flujos-de-trabajo.md) |
 | Ubicar código sin cargar todo el repositorio y reutilizar contexto entre tareas | [Mapa y contexto del repositorio](mapa-del-repositorio.md) |
 | Validar commits y comprobar cambios antes de un PR | [Convenciones y CI](entrega.md) |

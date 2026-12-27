@@ -37,5 +37,8 @@ jobs:
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: bun run commitlint --from "$PR_BASE_SHA" --to "$PR_HEAD_SHA" --verbose
 
+      - name: Verificar el gestor de tareas
+        run: bun test tests/task-manager.test.mjs
+
       - name: Validar tipos y compilar para GitHub Pages
         run: bun run build:pages
