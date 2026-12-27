@@ -29,7 +29,9 @@ Abre la dirección que muestra Vite. Usa `bun run build` para validar TypeScript
 
 Para comprobar la compilación local, ejecuta `bun run build` y luego `bun run preview`. Abre la URL que muestra Vite.
 
-Para GitHub Pages, usa `bun run build:pages` y publica el contenido de `dist-pages/`. La compilación usa la ruta base `/Engineering-Skills/` y genera un `index.html` para cada ruta pública, además del respaldo `404.html`.
+Cada actualización de `main` activa [Publicar GitHub Pages](.github/workflows/pages.yml). GitHub Actions ejecuta `bun run build:pages` y publica `dist-pages/` en [Engineering Skills](https://david-sanchez-2025.github.io/Engineering-Skills/). La compilación usa la ruta base `/Engineering-Skills/` y genera un `index.html` por ruta pública y un respaldo `404.html`.
+
+En Settings → Pages, selecciona GitHub Actions como origen. El entorno `github-pages` permite desplegar desde `main`. Para repetir una publicación, ejecuta el workflow manualmente desde esa rama.
 
 ## Catálogo web e instalación
 

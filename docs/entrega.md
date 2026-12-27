@@ -36,7 +36,7 @@ bun run build:pages
 
 El [workflow de validación](../.github/workflows/pull-request.yml) se ejecuta para PR hacia `dev`, `staging` y `main`. Instala dependencias con el lockfile congelado, valida los commits del PR mediante sus SHA y ejecuta la compilación para GitHub Pages. Esa compilación genera el catálogo y los ZIP y verifica TypeScript.
 
-El workflow de PR comprueba la entrega. El procedimiento para publicar el sitio está en el [README del proyecto](../README.md#desarrollo-local).
+El workflow de PR comprueba la entrega. Tras integrar en `main`, [GitHub Actions](../.github/workflows/pages.yml) publica el sitio automáticamente. Verifica que el despliegue corresponda al SHA integrado y comprueba el catálogo, una ruta directa y una descarga. Consulta el [README](../README.md#desarrollo-local) para repetir la publicación.
 
 ## Limpieza después de fusionar
 
