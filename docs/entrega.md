@@ -2,6 +2,18 @@
 
 Usa una rama de tarea basada en `dev` y abre el PR hacia `dev`. Las promociones a `staging` y `main` se hacen mediante PR separados.
 
+## Ramas y plantillas
+
+Al iniciar un repositorio vacío, sigue [github-workflow](../skills/github-workflow/SKILL.md). Con autorización publica main, crea y publica staging desde main y dev desde staging. Verifica las protecciones de cada rama y deja dev activa.
+
+| Origen | Base | Plantilla que completa el agente |
+| --- | --- | --- |
+| Rama de tarea | dev | [Desarrollo](../.github/PULL_REQUEST_TEMPLATE/development.md) |
+| dev | staging | [Validación](../.github/PULL_REQUEST_TEMPLATE/staging.md) |
+| staging | main | [Producción](../.github/PULL_REQUEST_TEMPLATE/production.md) |
+
+Antes de cada push de tarea, actualiza las referencias y aplica [el procedimiento de rebase](../skills/github-workflow/references/github-delivery.md) si falta parte de origin/dev. Las promociones se tramitan por PR separado sin rebase de ramas permanentes.
+
 ## Conventional Commits
 
 Escribe cada mensaje con el formato `tipo(ámbito): descripción`. El ámbito es opcional. Commitlint aplica la configuración estándar de Conventional Commits con tipos como `feat`, `fix`, `docs`, `refactor`, `test`, `build`, `ci` y `chore`.

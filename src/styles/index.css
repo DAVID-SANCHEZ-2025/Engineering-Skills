@@ -54,6 +54,15 @@ html[data-theme="light"] :is([data-slot="input"], [data-slot="textarea"]):focus:
 }
 
 @layer components {
+  [data-flow-branches]::before {
+    @apply absolute top-3 hidden border-t border-accent/60 sm:block;
+    content: "";
+  }
+  [data-flow-branches]::after {
+    @apply absolute left-1/2 top-0 hidden h-3 border-l border-accent/60 sm:block;
+    content: "";
+  }
+
   .hero {
     color: #f8fafc;
     background: radial-gradient(ellipse at 88% 0%, #30394f, transparent 70%), #151a2b;
