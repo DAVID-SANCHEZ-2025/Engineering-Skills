@@ -9,10 +9,10 @@ Identifica el resultado solicitado y el repositorio objetivo. Lee sus instruccio
 
 ## Orden de ejecución
 
-1. Identifica la etapa solicitada o recupera la pendiente desde el Markdown. Si una skill principal ya está activa, proporciona contexto y especialidades sin volver a invocarla.
+1. Para inventario, estado, historial o sincronización de tareas usa task-manager. Si solo se pide el listado, consulta los registros sin iniciar desarrollo ni cargar el grafo de código. Identifica la etapa solicitada o recupera la pendiente desde el Markdown. Si una skill principal ya está activa, proporciona contexto y especialidades sin volver a invocarla.
 2. En proyectos nuevos usa project-initialization. Para cada tarea en un repositorio existente usa project-context al iniciar o reanudar, incluso en cambios pequeños. Actualiza el grafo una vez por contexto y consulta solo las rutas necesarias.
 3. Selecciona las especialidades de la tabla antes de planificar, implementar o revisar. Define dominio, archivos y contrato. Aplica arquitectura antes de escribir y comprueba los límites en el diff final.
-4. Para una tarea sigue task-planning → task-development → task-delivery. Respeta el alcance de la etapa solicitada. Reutiliza el mismo Markdown, aprobaciones vigentes y rama. Una consulta o revisión aislada solo necesita contexto y especialidades.
+4. Para una tarea sigue task-planning → task-development → task-delivery. Respeta el alcance de la etapa solicitada. Con task-manager actualiza el estado y conserva el historial al cerrar. Reutiliza el mismo Markdown, aprobaciones vigentes y rama. Una consulta o revisión aislada solo necesita contexto y especialidades.
 
 | Cambio | Especialidad |
 | --- | --- |

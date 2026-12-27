@@ -126,6 +126,24 @@ export const workflows: Record<string, Workflow> = {
     ],
     end: "Continúa en la etapa correspondiente de Crear una tarea",
   },
+  "Consultar tareas y estados": {
+    start: "Quiero revisar el trabajo pendiente",
+    steps: [
+      {
+        skill: "task-manager",
+        title: "¿Dónde están registradas las tareas?",
+        branches: [
+          { label: "Local", action: "Lista los planes e historiales del directorio Git común." },
+          { label: "GitHub", action: "Consulta Issues y compáralos con los registros locales. Si hay acceso, revisa el tablero de Projects." },
+        ],
+      },
+      {
+        title: "Revisar estado y próxima acción",
+        detail: "Agrupa por repositorio y estado. Contrasta los criterios, bloqueos, rama, SHA y PR de la tarea elegida. Señala diferencias antes de sincronizar.",
+      },
+    ],
+    end: "Consulta el historial o retoma la etapa pendiente",
+  },
   "Crear una tarea": {
     start: "Tengo una solicitud o un plan pendiente",
     steps: [
@@ -206,6 +224,6 @@ export const workflows: Record<string, Workflow> = {
         ],
       },
     ],
-    end: "Verifica la fusión en dev y la documentación. Elimina solo el registro de esta tarea.",
+    end: "Verifica la fusión en dev y la documentación. Marca la tarea completada y conserva el historial con task-manager.",
   },
 };

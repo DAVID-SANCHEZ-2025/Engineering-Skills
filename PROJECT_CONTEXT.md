@@ -1,9 +1,9 @@
 # Contexto de Engineering Skills
 
-- **Objetivo.** Mantener treinta y dos guías reutilizables de ingeniería y ofrecerlas desde un catálogo público para Codex y Claude Code.
+- **Objetivo.** Mantener treinta y tres guías reutilizables de ingeniería y ofrecerlas desde un catálogo público para Codex y Claude Code.
 - **Fuentes.** Las guías, referencias y scripts se mantienen en `skills/`.
 - **Arquitectura.** Vite, React y Tailwind generan un sitio estático. TanStack Router usa rutas por archivo con el historial del navegador y conserva los filtros activos en la URL. TanStack Query carga el catálogo generado, Zod valida su forma y Zustand guarda las favoritas en el navegador.
-- **Distribución.** `bun run build` genera `dist/` con el sitio y 66 ZIP. Cada agente tiene un ZIP por skill y uno con el paquete completo.
+- **Distribución.** `bun run build` genera `dist/` con el sitio y 68 ZIP. Cada agente tiene un ZIP por skill y uno con el paquete completo.
 - **GitHub Pages.** `bun run build:pages` prepara las rutas directas en `dist-pages/` bajo la base `/Engineering-Skills/` y agrega un respaldo `404.html`.
 - **Instalación y lectura.** El catálogo enlaza las descargas completas y la guía de instalación. La guía y cada ficha ofrecen comandos con Bun. Cada ficha muestra el manifiesto y permite desplegar los archivos de referencia. `bun run install:skills` instala desde la copia local.
 - **Referencias.** La navegación incluye una página con las referencias externas del catálogo y enlaces a sus fuentes oficiales.

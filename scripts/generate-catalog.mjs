@@ -23,10 +23,10 @@ async function examplesFromManual(filename) {
 
 const skillExamples = await examplesFromManual("skills.md");
 const workflowExamples = [...await examplesFromManual("flujos-de-trabajo.md")].map(([title, prompt]) => ({ title, prompt }));
-if (!["Proyecto desde cero", "Proyecto existente", "Crear una tarea"].every(
+if (!["Proyecto desde cero", "Proyecto existente", "Crear una tarea", "Consultar tareas y estados"].every(
   (title) => workflowExamples.some((example) => example.title === title)
 ) || !workflowExamples.some(({ prompt }) => prompt.includes("[Describe la tarea]"))) {
-  throw new Error("Revisa los ejemplos de proyecto nuevo, proyecto existente y la plantilla de tarea.");
+  throw new Error("Revisa los ejemplos de proyectos, la plantilla de tarea y la consulta de estados.");
 }
 
 async function collectSkillFiles(directory, prefix = "") {

@@ -1,6 +1,6 @@
 # Engineering Skills
 
-Catálogo en español de treinta y dos skills de ingeniería para Codex y Claude Code. Cada skill incluye su manifiesto `SKILL.md` y las referencias que necesita.
+Catálogo en español de treinta y tres skills de ingeniería para Codex y Claude Code. Cada skill incluye su manifiesto `SKILL.md` y las referencias que necesita.
 
 ## Flujo recomendado
 
@@ -11,6 +11,10 @@ Instala el paquete completo para que `engineering-orchestrator` coordine las esp
 3. `task-delivery` formatea, revisa y prepara commits y PR hacia `dev`.
 
 Estas tres etapas sustituyen a `task-delivery-workflow`. El instalador conserva las carpetas anteriores. Si ya tenías esa guía, retírala de las skills activas al actualizar. Consulta [ejemplos y especialidades](docs/skills.md).
+
+## Consultar tareas
+
+En este repositorio usa `bun run tasks list` para ver tareas locales, `bun run tasks list --github` para incluir Issues y `bun run tasks show TASK-001` para consultar un plan. En otros proyectos usa el script de la [skill task-manager](skills/task-manager/SKILL.md) desde la raíz correspondiente. El historial privado permanece en el directorio Git común y no se distribuye al clonar.
 
 ## Desarrollo local
 
@@ -48,7 +52,7 @@ Para contribuir, consulta las [convenciones de commits y comprobaciones de PR](d
 
 ## Estructura
 
-- `skills/` contiene las treinta y dos skills y sus archivos de distribución.
+- `skills/` contiene las treinta y tres skills y sus archivos de distribución.
 - `src/features/catalog/` contiene los componentes, esquemas, consultas y favoritos del catálogo.
 - `src/routes/` define las rutas por archivo. `src/features/tanstack-router/` contiene la configuración del router y sus componentes compartidos.
 - `src/components/ui/` contiene los componentes compartidos de shadcn/ui.

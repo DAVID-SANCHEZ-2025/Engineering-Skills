@@ -41,7 +41,7 @@ El generador cubre imports de JavaScript y TypeScript, reexports y aliases simpl
 | Cambio transversal o incorporación a un repositorio grande | Índice existente y un mapa breve de dominios, entradas y dependencias relevantes. |
 | Aviso de un paquete vulnerable | Manifiesto, lockfile y cadena de dependencias del paquete. |
 
-El grafo de dependencias de paquetes sirve para rastrear versiones y avisos de seguridad. Un mapa de arquitectura muestra puntos de entrada y cómo se conectan los módulos. El registro temporal de una tarea guarda decisiones, evidencia y el siguiente paso para reanudar. Cada recurso responde a preguntas distintas.
+El grafo de dependencias de paquetes sirve para rastrear versiones y avisos de seguridad. Un mapa de arquitectura muestra puntos de entrada y cómo se conectan los módulos. El registro local de una tarea guarda decisiones, evidencia y el siguiente paso para reanudar. Cada recurso responde a preguntas distintas.
 
 ## Cómo reutilizar un mapa
 

@@ -2,6 +2,7 @@ export const catalog = [
   { id: "engineering-orchestrator", title: "Orquestación de ingeniería", category: "Arquitectura", tags: ["Arquitectura", "TypeScript", "Workflows"] },
   { id: "project-initialization", title: "Inicio de proyectos", category: "Arquitectura", tags: ["React", "Hono", "TypeScript"] },
   { id: "project-context", title: "Contexto y grafo", category: "Arquitectura", tags: ["Grafo", "Bun", "Dependencias"] },
+  { id: "task-manager", title: "Gestión de tareas", category: "DevOps", tags: ["GitHub Issues", "Projects", "Kanban", "Historial"] },
   { id: "task-planning", title: "Planificación de tareas", category: "DevOps", tags: ["Markdown", "Planificación", "Criterios"] },
   { id: "task-development", title: "Desarrollo de tareas", category: "DevOps", tags: ["Git", "Worktrees", "Implementación"] },
   { id: "task-delivery", title: "Entrega de tareas", category: "DevOps", tags: ["PR", "CI", "Conventional-Commits"] },

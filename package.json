@@ -7,6 +7,7 @@
   "scripts": {
     "catalog": "bun scripts/generate-catalog.mjs",
     "graph": "bun skills/project-context/scripts/repository-graph.mjs",
+    "tasks": "bun skills/task-manager/scripts/tasks.mjs",
     "commitlint": "bun --bun node_modules/@commitlint/cli/cli.js",
     "install:skills": "bun run catalog && bun scripts/install-global.mjs",
     "dev": "bun run catalog && vite",

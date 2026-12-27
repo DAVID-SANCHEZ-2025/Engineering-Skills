@@ -37,6 +37,12 @@ Sustituye el texto entre corchetes por el cambio que necesitas y el resultado es
 
 > Usa engineering-orchestrator con task-planning para planificar esta tarea: [Describe la tarea]. Actualiza el grafo con project-context y consulta los módulos afectados. Aclara las dudas de alcance, define criterios de aceptación y pruebas, y guarda el plan en un archivo Markdown. Indícame la ruta y espera mi aprobación antes de crear la rama o implementar.
 
+## Consultar tareas y estados
+
+> Usa task-manager para listar tareas locales y de GitHub Issues por estado. Muéstrame los bloqueos y los PR pendientes de aprobación, con sus ramas y últimos commits registrados. Señala las diferencias sin modificar GitHub ni los planes.
+
+La consulta se ejecuta en el agente desde el repositorio elegido. El sitio estático solo prepara el mensaje. Para consultar un espacio de trabajo con dos repositorios, identifica el origen de cada tarea.
+
 ## Aprobaciones para ambos casos
 
 Consulta las [verificaciones por etapa](../skills/engineering-quality/SKILL.md#verificación-por-etapa). En proyectos nuevos, añade pruebas de lógica crítica con Bun Test y conserva las pruebas existentes. Cuando se necesite automatizar recorridos completos, usa Playwright en un proyecto independiente `e2e/` contra la versión desplegada en staging.
@@ -53,7 +59,7 @@ Consulta las [verificaciones por etapa](../skills/engineering-quality/SKILL.md#v
 | PR abierto y checks identificados | «Usa engineering-quality para la revisión final de este PR». | Revisar el diff remoto y el commit identificado, y presentar alternativas con su evidencia. |
 | Revisión final lista | «Apruebo fusionar el PR #42 con el SHA que acabas de verificar». | Fusionar ese commit si pasan los checks y se cumplen las reglas del repositorio. |
 
-Si eliges una corrección después de abrir el PR, el agente conserva la rama y el PR, repite las comprobaciones afectadas y pide aprobación para el merge del nuevo SHA. Tras confirmar el merge, elimina el registro temporal de esa tarea y conserva la documentación permanente e indexada.
+Si eliges una corrección después de abrir el PR, el agente conserva la rama y el PR, repite las comprobaciones afectadas y pide aprobación para el merge del nuevo SHA. Tras confirmar el merge, marca la tarea completada y conserva su historial junto con la documentación permanente e indexada.
 
 Para retomar otra sesión, abre el repositorio y pide «Retoma engineering-orchestrator con el registro en [ruta]. Comprueba rama, commit, PR y checks antes de seguir». [Registro y planificación](../skills/task-planning/references/task-record.md)
 

@@ -1,4 +1,4 @@
-# Las treinta y dos skills con ejemplos
+# Las treinta y tres skills con ejemplos
 
 Abre una sesión de Codex o Claude Code con acceso al repositorio y a las skills instaladas. Puedes escribir el ejemplo en lenguaje natural o pedir una skill por nombre. Para invocación explícita, antepone `$` al nombre en Codex o `/` en Claude Code y escribe el comando al comienzo del mensaje. En las tarjetas del catálogo aparece el identificador técnico.
 
@@ -37,6 +37,14 @@ Indexa repositorios existentes y localiza dependencias, consumidores y convencio
 > Actualiza el grafo y localiza los consumidores del listado de citas.
 
 [Skill](../skills/project-context/SKILL.md)
+
+## task-manager
+
+Consulta el inventario durante las tres etapas. GitHub Issues conserva el estado compartido y el Markdown local conserva la planificación y el historial. GitHub Projects permite visualizar el tablero cuando tienes acceso.
+
+> Lista las tareas locales y los Issues. Agrúpalos por estado e indica los bloqueos, las ramas y los PR pendientes de aprobación. Señala discrepancias sin modificar registros.
+
+[Skill](../skills/task-manager/SKILL.md) · [Sincronización con GitHub](../skills/task-manager/references/github.md)
 
 ## task-planning
 
