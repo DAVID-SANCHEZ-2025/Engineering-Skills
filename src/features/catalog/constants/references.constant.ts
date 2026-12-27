@@ -1,6 +1,11 @@
 export const references = [
   { title: "Hono Skills", provider: "Hono", url: "https://hono.dev/docs/agents", use: "Referencia de APIs y pruebas de rutas Hono." },
-  { title: "Drizzle agent skills", provider: "Drizzle", url: "https://orm.drizzle.team/docs/cockroach/drizzle-kit-skills", use: "Operaciones de esquema y Drizzle Kit, según versión compatible." },
+  { title: "Instalación", provider: "Bun", url: "https://bun.com/docs/pm/cli/install", use: "Runtime, lockfile y scripts." },
+  { title: "RFC 8725", provider: "JWT", url: "https://www.rfc-editor.org/rfc/rfc8725", use: "Tokens y claims." },
+  { title: "EXPLAIN", provider: "PostgreSQL", url: "https://www.postgresql.org/docs/current/using-explain.html", use: "Planes, índices y bloqueos." },
+  { title: "Generación de migraciones", provider: "Drizzle ORM", url: "https://orm.drizzle.team/docs/drizzle-kit-generate", use: "Esquemas y migraciones." },
+  { title: "URLs prefirmadas", provider: "Amazon S3", url: "https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html", use: "Objetos y URLs firmadas." },
+  { title: "Skills oficiales de Docker", provider: "Docker", url: "https://docs.docker.com/ai/skills/", use: "Imágenes y Compose." },
   { title: "Postgres Best Practices", provider: "Supabase", url: "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices", use: "Índices, concurrencia, conexiones y diagnóstico de consultas." },
   { title: "TanStack Intent", provider: "TanStack", url: "https://tanstack.com/intent/latest/docs/concepts/configuration", use: "Guías vinculadas a versiones de Router, Query y Table compatibles." },
   { title: "shadcn/ui", provider: "shadcn", url: "https://ui.shadcn.com/docs/skills", use: "Guía de componentes, configuración y estilos." },
