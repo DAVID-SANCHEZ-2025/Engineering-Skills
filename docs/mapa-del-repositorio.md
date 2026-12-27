@@ -1,6 +1,6 @@
 # Mapa y contexto del repositorio
 
-**Puedes crear un grafo del repositorio y reutilizarlo entre sesiones de la misma máquina.** El orquestador lo consulta cuando pides un grafo o el cambio cruza módulos. Para un ajuste puntual, sigue usando exploración dirigida desde el punto de entrada. [Orquestador](../skills/engineering-orchestrator/SKILL.md)
+**Puedes crear un grafo del repositorio y reutilizarlo entre sesiones de la misma máquina.** El orquestador usa project-context al iniciar o retomar una tarea existente. Las consultas se limitan al flujo afectado. [Orquestador](../skills/engineering-orchestrator/SKILL.md)
 
 ## Crear y consultar el grafo
 
@@ -12,17 +12,17 @@ bun run graph query src/main.tsx 2
 bun run graph query src/features/catalog 2
 ```
 
-En otro proyecto, instala o actualiza `engineering-orchestrator` y pídele en el chat «Crea un grafo del repositorio y consúltalo al planificar el flujo de citas». Para ejecutarlo directamente, usa Bun con la ruta al script instalado y corre el comando **desde la raíz del proyecto objetivo**. Por ejemplo, en Windows con una instalación personal de Codex:
+En otro proyecto, instala o actualiza `project-context` y `engineering-orchestrator` y pídele en el chat «Crea un grafo del repositorio y consúltalo al planificar el flujo de citas». Para ejecutarlo directamente, usa Bun con la ruta al script instalado y corre el comando **desde la raíz del proyecto objetivo**. Por ejemplo, en Windows con una instalación personal de Codex:
 
 ```powershell
-$script = Join-Path $env:USERPROFILE '.agents/skills/engineering-orchestrator/scripts/repository-graph.mjs'
+$script = Join-Path $env:USERPROFILE '.agents/skills/project-context/scripts/repository-graph.mjs'
 bun $script update
 bun $script query src/agenda/service.ts 2
 ```
 
 Para Claude Code, usa `.claude/skills/`. Sustituye la ruta de ejemplo por un archivo o directorio del proyecto. El número indica cuántos niveles seguir en ambas direcciones. La caché guarda relaciones y metadatos, y se vuelve a analizar el contenido de los archivos nuevos o modificados. Cada consulta muestra un grupo acotado de dependencias y consumidores para evitar cargar el grafo completo en el chat.
 
-El generador cubre imports de JavaScript y TypeScript, reexports y aliases simples de `tsconfig.json`. Usa las instrucciones y el código para confirmar vínculos de negocio, contratos HTTP, tablas, imports dinámicos calculados y configuraciones que el índice no resuelva. [Cobertura del generador](../skills/engineering-orchestrator/references/repository-graph.md)
+El generador cubre imports de JavaScript y TypeScript, reexports y aliases simples de `tsconfig.json`. Usa las instrucciones y el código para confirmar vínculos de negocio, contratos HTTP, tablas, imports dinámicos calculados y configuraciones que el índice no resuelva. [Cobertura del generador](../skills/project-context/references/repository-graph.md)
 
 ## Entradas de Engineering Skills
 
@@ -41,7 +41,7 @@ El generador cubre imports de JavaScript y TypeScript, reexports y aliases simpl
 | Cambio transversal o incorporación a un repositorio grande | Índice existente y un mapa breve de dominios, entradas y dependencias relevantes. |
 | Aviso de un paquete vulnerable | Manifiesto, lockfile y cadena de dependencias del paquete. |
 
-El grafo de dependencias de paquetes sirve para rastrear versiones y avisos de seguridad. Un mapa de arquitectura muestra puntos de entrada y cómo se conectan los módulos. El registro temporal de una tarea guarda decisiones, evidencia y el siguiente paso para reanudar. Cada recurso responde a preguntas distintas.
+El grafo de dependencias de paquetes sirve para rastrear versiones y avisos de seguridad. Un mapa de arquitectura muestra puntos de entrada y cómo se conectan los módulos. El registro local de una tarea guarda decisiones, evidencia y el siguiente paso para reanudar. Cada recurso responde a preguntas distintas.
 
 ## Cómo reutilizar un mapa
 
